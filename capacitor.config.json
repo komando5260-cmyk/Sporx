@@ -1,8 +1,7 @@
 {
   "appId": "com.evdespor.beltakip",
   "appName": "Evde Spor Takip",
-  "webDir": ".",
-  "bundledWebRuntime": false,
+  "webDir": "www",
   "server": {
     "androidScheme": "https"
   }
