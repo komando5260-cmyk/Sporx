@@ -1,4 +1,3 @@
-
 name: Android APK Olustur
 
 on:
@@ -27,6 +26,13 @@ jobs:
 
       - name: Paketleri Yukle
         run: npm install
+
+      - name: Web Dosyalarini Hazirla
+        run: |
+          mkdir -p www
+          cp index.html www/ || true
+          cp manifest.json www/ || true
+          if [ -d "gifs" ]; then cp -r gifs www/; fi
 
       - name: Android Projesini Hazirla
         run: |
