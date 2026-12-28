@@ -1,9 +1,0 @@
-{
-  "name": "Bel ve Topuk Dostu Evde Spor Takip",
-  "short_name": "Evde Spor",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0d1117",
-  "theme_color": "#ef4444",
-  "orientation": "portrait"
-}
